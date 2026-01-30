@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "927877595179",
+    "project_id": "alrahaf-90e16",
+    "storage_bucket": "alrahaf-90e16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927877595179:android:8a33985109b1962630ea6e",
+        "android_client_info": {
+          "package_name": "com.alrahaf.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6VU3Z-IrlQUrf09-R3_Xj_KAbmuGlNa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927877595179:android:9d8ef9e74f70858430ea6e",
+        "android_client_info": {
+          "package_name": "com.alrahafc.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6VU3Z-IrlQUrf09-R3_Xj_KAbmuGlNa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927877595179:android:e12e2acdcdaa3a4e30ea6e",
+        "android_client_info": {
+          "package_name": "com.alrahafd.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6VU3Z-IrlQUrf09-R3_Xj_KAbmuGlNa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927877595179:android:3050e67c5fdae0a930ea6e",
+        "android_client_info": {
+          "package_name": "com.example.alrahaf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6VU3Z-IrlQUrf09-R3_Xj_KAbmuGlNa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927877595179:android:8c5f564cfa516b2230ea6e",
+        "android_client_info": {
+          "package_name": "com.example.alrahaf_dashbord"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6VU3Z-IrlQUrf09-R3_Xj_KAbmuGlNa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
